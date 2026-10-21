@@ -212,9 +212,19 @@ public interface ProjectileOverrideConfig extends Config
 	@ConfigItem(
 		keyName = "olm",
 		name = "Olm",
-		description = "Projectile override for Olm in the Chambers of Xeric"
+		description = "Projectile override for the prayer-disabling orbs of Olm in the Chambers of Xeric"
 	)
 	default BossProjectiles Olm() 
+	{
+		return BossProjectiles.DEFAULT;
+	}
+
+	@ConfigItem(
+		keyName = "olm-autos",
+		name = "Olm autos",
+		description = "Projectile override for the standard magic and ranged attacks of Olm in the Chambers of Xeric"
+	)
+	default BossProjectiles OlmAutos()
 	{
 		return BossProjectiles.DEFAULT;
 	}

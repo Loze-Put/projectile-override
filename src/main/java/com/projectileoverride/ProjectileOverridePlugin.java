@@ -120,6 +120,7 @@ public class ProjectileOverridePlugin extends Plugin
 		hydrateOverrideMap(BossProjectiles.MOIA, config.Moia());
 		hydrateOverrideMap(BossProjectiles.OCELLUS, config.Ocellus());
 		hydrateOverrideMap(BossProjectiles.OLM, config.Olm());
+		hydrateOverrideMap(BossProjectiles.OLM_AUTOS, config.OlmAutos());
 		hydrateOverrideMap(BossProjectiles.SCURRIUS, config.Scurrius());
 		hydrateOverrideMap(BossProjectiles.SOTETSEG, config.Sotetseg());
 		hydrateOverrideMap(BossProjectiles.TORMENTED_DEMON, config.TormentedDemon());
