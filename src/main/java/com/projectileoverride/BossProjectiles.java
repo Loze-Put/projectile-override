@@ -28,7 +28,7 @@ public enum BossProjectiles
 	MOIA("Moia", 4213, 4214, new int[] { 16216 }),
 	OCELLUS("Ocellus", 4229, 4232, new int[] { 16472 }),
 	OLM("Olm", 1341, 1343, 1345),
-	OLM_AUTOS("Olm autos", 1339, 1340, new int[] { 12889 }),
+	OLM_BASICS("Olm basics", 1339, 1340, new int[] { 12889 }),
 	SCURRIUS("Scurrius", 2640, 2642),
 	SOTETSEG("Sotetseg", 1606, 1607),
 	TORMENTED_DEMON("Tormented Demon", 2853, 2857),

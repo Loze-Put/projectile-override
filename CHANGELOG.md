@@ -3,9 +3,10 @@
 All notable changes to this plugin will be documented in this file.
 
 ----------------------------------------------------------------------
-## [1.0.10] - 2026-10-23
+## [1.0.10] - 2026-12-15
 ### Added
-- Added the Fractured Archive bosses.
+- Added the Fractured Archives projectiles. Note that the Fractured Archive boss projectiles can not be overrriden. They can only be used to override other bosses` projectiles.
+- Added olm basic attacks.
 ### Fixed
 - Fixed an issue where the Vardorvis override would override a Shockwave Colossus.
 - Fixed an issue where the Kalphite Queens ranged attack would not be overridden.
