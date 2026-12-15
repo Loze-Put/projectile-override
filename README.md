@@ -29,6 +29,7 @@ Boss projectiles can be replaced by any other bosses' projectiles. Note that not
 | Moia                    | ❌              |
 | Ocellus                 | ❌              |
 | Olm                     | ✅              |
+| Olm autos               | ❌              |
 | Scurrius                | ❌              |
 | Sotetseg                | ❌              |
 | Tormented Demon         | ❌              |
